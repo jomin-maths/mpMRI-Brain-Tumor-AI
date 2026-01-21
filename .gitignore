@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Conda / virtual env
+env/
+.conda/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MRI data (DO NOT UPLOAD)
+data/raw/
+data/segmentations/
+*.nii
+*.nii.gz
+
+# Outputs
+features_all*.csv
+*.pt
+*.h5
+
+# OS
+.DS_Store

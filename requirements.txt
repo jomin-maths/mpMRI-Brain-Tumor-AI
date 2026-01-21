@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+nibabel
+SimpleITK
+pyradiomics
+scikit-learn
+xgboost
+lifelines
+matplotlib
+
